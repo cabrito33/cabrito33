@@ -2,7 +2,7 @@
 # Hi, I'm Afonso Pedro 👋
 
 [![Iscte](https://img.shields.io/badge/Iscte-University%20Institute%20of%20Lisbon-005CA9?style=flat-square)](https://www.iscte-iul.pt/)
-![Location](https://img.shields.io/badge/Location-Lisbon%2C%20Portugal-555555?style=flat-square)
+![Location](https://img.shields.io/badge/Location-Lisbon%20Portugal-555555?style=flat-square)
 
 ## About Me
 
@@ -26,7 +26,7 @@ My interests focus on robotics, industrial automation, embedded systems, compute
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 ![CoppeliaSim](https://img.shields.io/badge/CoppeliaSim-555555?style=flat-square)
 ![OpenPLC](https://img.shields.io/badge/OpenPLC-007ACC?style=flat-square)
-![CODESYS](https://img.shields.io/badge/CODESYS-B71C1C?style=flat-square)
-![LabVIEW](https://img.shields.io/badge/LabVIEW-FFDB00?style=flat-square&logo=labview&logoColor=black)
+![CODESYS](https://img.shields.io/static/v1?label=&message=CODESYS&color=B71C1C&style=flat-square)
+![LabVIEW](https://img.shields.io/static/v1?label=&message=LabVIEW&color=FFDB00&style=flat-square)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
